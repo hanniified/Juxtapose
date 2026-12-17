@@ -2,3 +2,65 @@
 @media(max-width:900px){.xp-hero{min-height:auto;padding-top:135px;padding-bottom:70px}.xp-hero-inner{grid-template-columns:1fr;gap:35px}.xp-hero-visual,.xp-coming-art{min-height:360px;aspect-ratio:1.45}.xp-story-grid{grid-template-columns:1fr;gap:25px;margin:42px 0 50px}.xp-moments{grid-template-columns:repeat(2,1fr)}.xp-footer{flex-wrap:wrap;gap:18px}.xp-footer nav{margin-left:0}.xp-footer>small{margin-left:auto}}
 @media(max-width:600px){.xp-edge{width:5px}.xp-header{left:5px;min-height:68px;gap:12px;padding:8px 17px}.xp-brand{width:48px;height:48px}.xp-context{font-size:7px;letter-spacing:.08em}.xp-context i{padding-inline:3px}.xp-menu-toggle{font-size:0;gap:0}.xp-menu-toggle span{font-size:16px}.xp-menu{top:65px;right:12px}.xp-hero{padding-top:105px;padding-bottom:60px}.xp-hero h1{font-size:clamp(54px,15vw,84px)}.xp-hero-visual,.xp-coming-art{min-height:280px;aspect-ratio:1.08}.xp-scroll-note{bottom:15px;font-size:7px}.xp-story{padding:69px 0 75px}.xp-story h2{font-size:clamp(38px,11vw,64px)}.xp-moments,.xp-moments-three{grid-template-columns:1fr 1fr}.xp-moments article{min-height:180px;padding:14px}.xp-moments h3{font-size:23px;margin-top:24px}.xp-detail-slots{grid-template-columns:1fr}.xp-detail-slots>div{min-height:72px;padding:14px 0;border-right:0;border-bottom:1px solid var(--line)}.xp-detail-slots>div:last-child{border-bottom:0}.xp-cta{padding:64px 0}.xp-cta-inner{align-items:flex-start;flex-direction:column}.xp-cta h2{font-size:clamp(42px,12vw,67px)}.xp-footer{padding-top:24px;padding-bottom:28px}.xp-footer nav{width:100%;gap:12px 18px}.xp-footer>small{margin-left:0}.xp-footer-brand span{font-size:6px}}
 @media(prefers-reduced-motion:reduce){.xp-menu-toggle span,.experience-page-card{transition:none}}
+/* Rung Reet Sequel: a warm, festival-led expression of the Juxtapose system. */
+.rung-page{--bg:#27101b;--white:#fff3dc;--orange:#e5bd54;--line:#e9ca8333;background:var(--bg)}
+.rung-page .xp-header{background:#27101bea}
+.rung-page .xp-hero{background:linear-gradient(112deg,#27101b 0%,#351421 54%,#27101b 100%)}
+.rung-page .xp-hero::before{right:-18%;top:-8%;border-color:#e5bd5438;box-shadow:0 0 0 48px #e5bd5407,0 0 0 96px #e5bd5405}
+.rung-page .xp-button{color:#24101a}
+.rung-page .xp-event-note{margin:18px 0 0;color:#ba9d85;font-size:10px;letter-spacing:.04em}
+.rung-page .xp-rung-art{position:relative;min-height:440px;aspect-ratio:1.16;display:grid;place-items:center;overflow:hidden;border:1px solid #e5bd5466;background:radial-gradient(ellipse at 50% 48%,#e5bd5419,transparent 48%),linear-gradient(140deg,#371724,#1f0d17 72%)}
+.rung-page .xp-rung-frame{position:absolute;inset:5%;border:1px solid #dfbb5d83;clip-path:polygon(18% 0,82% 0,100% 18%,100% 82%,82% 100%,18% 100%,0 82%,0 18%);pointer-events:none}
+.rung-page .xp-rung-frame::after{content:"";position:absolute;inset:7%;border:1px solid #ffffff35;clip-path:inherit}
+.rung-page .xp-rung-art img{position:relative;z-index:2;width:min(82%,570px);max-height:78%;object-fit:contain;filter:drop-shadow(0 20px 36px #13050caa);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.rung-page .xp-rung-art:hover img{transform:scale(1.035)}
+.rung-page .xp-rung-art-tag{position:absolute;z-index:3;bottom:16px;color:#e4c875;font-size:8px;letter-spacing:.18em}
+.rung-page .xp-rung-art-tag i{padding-inline:7px;color:#fff0ca;font-style:normal}
+.rung-page .xp-rung-spark{position:absolute;z-index:1;color:#f0cf69;text-shadow:0 0 24px #e5bd5466}
+.rung-page .xp-rung-spark-one{top:12%;right:15%;font-size:26px}
+.rung-page .xp-rung-spark-two{bottom:17%;left:13%;font-size:20px}
+.rung-page .xp-rung-stats{border-bottom:1px solid var(--line);background:#1c0b13}
+.rung-page .xp-rung-stats-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.rung-page .xp-rung-stats-grid>div{min-height:120px;padding:24px 26px;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;gap:8px}
+.rung-page .xp-rung-stats-grid>div:first-child{padding-left:0}
+.rung-page .xp-rung-stats-grid>div:last-child{border:0}
+.rung-page .xp-rung-stats small,.rung-page .xp-rung-contact-card small{color:#d7b657;font-size:8px;letter-spacing:.15em}
+.rung-page .xp-rung-stats strong{color:var(--white);font-size:clamp(20px,2.4vw,31px);font-weight:500;letter-spacing:-.04em}
+.rung-page .xp-rung-stats strong i{color:#d2bd93;font-size:.56em;font-style:normal}
+.rung-page .xp-rung-stats span{color:#a99a8e;font-size:9px}
+.rung-page .xp-rung-moments article{background:#321522;border-top-color:#e5bd54}
+.rung-page .xp-rung-moments small{color:#d4b459}
+.rung-page .xp-rung-moments p{color:#d0bfae}
+.rung-page .xp-rung-lineup{padding:100px 0 110px;border-bottom:1px solid var(--line);background:#1c0b13}
+.rung-page .xp-rung-lineup-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.rung-page .xp-rung-performer{border:1px solid #e5bd5444;background:linear-gradient(135deg,#371724,#28111c);transition:border-color .2s,transform .2s}
+.rung-page .xp-rung-performer:hover{border-color:#e5bd54aa;transform:translateY(-2px)}
+.rung-page .xp-rung-performer summary{position:relative;display:block;min-height:190px;padding:25px;cursor:pointer;list-style:none}
+.rung-page .xp-rung-performer summary::-webkit-details-marker{display:none}
+.rung-page .xp-rung-performer summary::after{content:"+";position:absolute;top:22px;right:24px;color:#e5bd54;font-size:21px;transition:transform .2s}
+.rung-page .xp-rung-performer[open] summary::after{transform:rotate(45deg)}
+.rung-page .xp-rung-performer summary small{color:#d9b956;font-size:8px;letter-spacing:.15em}
+.rung-page .xp-rung-performer summary small i{padding-inline:7px;font-style:normal;color:#fff0ca}
+.rung-page .xp-rung-performer h3{margin:34px 0 18px;color:var(--white);font-size:clamp(28px,4vw,48px);font-weight:500;letter-spacing:-.055em}
+.rung-page .xp-rung-performer summary span{color:#b9a697;font-size:9px}
+.rung-page .xp-rung-performer summary span b{margin-left:8px;color:#e5bd54;font-size:14px}
+.rung-page .xp-rung-performer-body{padding:0 25px 22px;color:#d0bfae;font-size:11px;line-height:1.7}
+.rung-page .xp-rung-performer-body p{margin:0 0 8px}
+.rung-page .xp-rung-performer-body .xp-artist-status{color:#d9b956;font-size:9px}
+.rung-page .xp-rung-details{padding:85px 0 92px;background:#2b111d}
+.rung-page .xp-detail-slots{border-color:var(--line)}
+.rung-page .xp-detail-slots>div{border-color:var(--line)}
+.rung-page .xp-detail-slots small{color:#d9b956}
+.rung-page .xp-rung-disclaimer{max-width:680px;margin:20px 0 0;color:#b9a99a;font-size:10px;line-height:1.7}
+.rung-page .xp-rung-cta{background:#351421}
+.rung-page .xp-rung-contact-intro{max-width:510px;color:#cfbaaa;font-size:12px;line-height:1.7}
+.rung-page .xp-rung-cta-actions{display:flex;align-items:center;gap:23px;flex-wrap:wrap;margin-top:24px}
+.rung-page .xp-rung-contact-card{min-width:250px;padding:22px;border:1px solid #e5bd5466;background:#29101b;display:flex;flex-direction:column;gap:13px}
+.rung-page .xp-rung-contact-card>b{color:var(--white);font-size:17px;font-weight:500}
+.rung-page .xp-rung-contact-card>a{color:#e5bd54;font-size:13px}
+.rung-page .xp-rung-contact-card>a span{float:right}
+.rung-page .xp-footer{border-top:1px solid var(--line)}
+.rung-page .xp-footer nav a:hover{color:#f2d276}
+@media(max-width:900px){.rung-page .xp-rung-stats-grid{grid-template-columns:repeat(3,1fr)}.rung-page .xp-rung-stats-grid>div{padding-inline:15px}.rung-page .xp-rung-lineup{padding:75px 0}.rung-page .xp-rung-art{min-height:360px;aspect-ratio:1.45}}
+@media(max-width:600px){.rung-page .xp-rung-art{min-height:280px;aspect-ratio:1.08}.rung-page .xp-rung-stats-grid{grid-template-columns:1fr}.rung-page .xp-rung-stats-grid>div,.rung-page .xp-rung-stats-grid>div:first-child{min-height:90px;padding:14px 0;border-right:0;border-bottom:1px solid var(--line)}.rung-page .xp-rung-stats-grid>div:last-child{border-bottom:0}.rung-page .xp-rung-moments{grid-template-columns:1fr 1fr}.rung-page .xp-rung-lineup{padding:65px 0 72px}.rung-page .xp-rung-lineup-grid{grid-template-columns:1fr}.rung-page .xp-rung-performer summary{min-height:160px;padding:19px}.rung-page .xp-rung-performer summary::after{top:16px;right:17px}.rung-page .xp-rung-performer h3{margin-top:29px}.rung-page .xp-rung-performer-body{padding-inline:19px}.rung-page .xp-rung-details{padding:62px 0 68px}.rung-page .xp-rung-cta-actions{align-items:flex-start;flex-direction:column;gap:17px}.rung-page .xp-rung-contact-card{width:100%;min-width:0}}
+@media(prefers-reduced-motion:reduce){.rung-page .xp-rung-art img,.rung-page .xp-rung-performer{transition:none}}

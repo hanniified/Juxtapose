@@ -1,0 +1,10 @@
+{
+  "name": "juxtapose-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static company website for Juxtapose.",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
