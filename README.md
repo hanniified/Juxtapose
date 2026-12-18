@@ -17,5 +17,5 @@ The local server is implemented with Node.js built-ins in server.mjs.
 - pages/nexgen-connect.html — NexGen Connect
 - pages/rung-reet-sequel.html — Rung Reet Sequel event page
 
-The event page reflects the supplied proposal. Dates and venue remain to be confirmed; attendance and featured performer appearances are marked as projections or proposals.
+The event page reflects the supplied proposal. Dates and venue remain to be confirmed; attendance is labeled as a projection.
 Registration forms prepare email drafts for the Juxtapose team; the static site does not store submissions.
